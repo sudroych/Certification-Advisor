@@ -1,19 +1,26 @@
 # 🎓 Microsoft Certification Advisor
 
-A comprehensive web-based guide to help consultants navigate the Microsoft Azure Fundamentals (AZ-900) certification process with a clear, step-by-step approach.
+A comprehensive web-based guide to help consultants navigate Microsoft certification processes with clear, step-by-step approaches for multiple certifications.
 
 ## 📋 Overview
 
-This project provides a clean, professional, and interactive webpage that guides users through every step of obtaining the Microsoft Azure Fundamentals (AZ-900) certification. From creating a Microsoft account to receiving the certification, this guide covers all essential information in an easy-to-follow format.
+This project provides clean, professional, and interactive webpages that guide users through every step of obtaining Microsoft certifications. Currently includes guides for:
+- **AZ-900**: Azure Fundamentals
+- **AZ-204**: Developing Solutions for Microsoft Azure
+- **MB-800**: Microsoft Dynamics 365 Business Central Functional Consultant
+
+From creating a Microsoft account to receiving the certification, these guides cover all essential information in an easy-to-follow format.
 
 ## ✨ Features
 
 ### Core Features
-- **Step-by-Step Guide**: 9 detailed steps covering the entire certification journey
+- **Multiple Certification Guides**: AZ-900, AZ-204, and MB-800 certifications
+- **Step-by-Step Guides**: Detailed steps covering the entire certification journey for each exam
 - **Certification Overview**: Complete exam details including duration, cost, and passing score
 - **Prerequisites Checklist**: Clear list of requirements before starting
 - **Study Resources**: Curated list of official and community resources
 - **Pro Tips**: Expert advice for exam success
+- **Home Page**: Easy navigation between different certification guides
 
 ### Interactive Elements
 - **Smooth Scrolling Navigation**: Easy navigation between sections
@@ -52,10 +59,15 @@ This project provides a clean, professional, and interactive webpage that guides
 
 ```
 Certification Advisor/
-├── index.html          # Main HTML file with content structure
+├── index.html          # Home page with certification selection
+├── az-900.html         # Azure Fundamentals (AZ-900) guide
+├── az-204.html         # Azure Developer Associate (AZ-204) guide
+├── mb-800.html         # Dynamics 365 Business Central (MB-800) guide
 ├── styles.css          # CSS styling and responsive design
 ├── script.js           # JavaScript for interactivity
-└── README.md           # Project documentation (this file)
+├── README.md           # Project documentation (this file)
+├── DEPLOYMENT_GUIDE.md # Deployment instructions
+└── .gitignore          # Git ignore file
 ```
 
 ## 🎯 Usage Guide
@@ -69,9 +81,11 @@ Certification Advisor/
 
 ### Sections
 
-1. **Overview**: Learn about the AZ-900 certification basics
+Each certification guide includes:
+
+1. **Overview**: Learn about the certification basics
 2. **Prerequisites**: Check what you need before starting
-3. **Steps**: Follow the 9-step guide from start to finish
+3. **Steps**: Follow the detailed step-by-step guide
 4. **Resources**: Access curated study materials and links
 5. **Pro Tips**: Get expert advice for exam success
 
@@ -100,10 +114,11 @@ Edit the CSS variables in `styles.css`:
 ### Adding More Certifications
 To add additional certifications:
 
-1. Duplicate the step-by-step section in `index.html`
-2. Update the content for the new certification
-3. Add navigation links in the header
-4. Update the hero section title
+1. Create a new HTML file (e.g., `az-305.html`)
+2. Copy the structure from an existing certification guide
+3. Update the content for the new certification
+4. Add a new certification card in `index.html`
+5. Update this README with the new certification
 
 ### Modifying Content
 All content is in `index.html`. Simply edit the text within the HTML tags to update information.
@@ -146,13 +161,14 @@ This project follows these design principles:
 Potential features for future versions:
 
 - [ ] Progress tracking with local storage
-- [ ] Multiple certification tracks (Azure, Microsoft 365, etc.)
+- [x] Multiple certification tracks (Azure, Dynamics 365)
 - [ ] Interactive quiz/practice questions
 - [ ] Study schedule generator
 - [ ] Dark mode toggle
 - [ ] Multi-language support
 - [ ] PWA (Progressive Web App) capabilities
 - [ ] Integration with Microsoft Learn API
+- [ ] More certification guides (AZ-305, MS-900, PL-900, etc.)
 
 ## 📝 Content Sources
 
@@ -198,7 +214,7 @@ For questions about Microsoft certifications:
 
 **Last Updated**: April 2026
 
-**Version**: 1.0.0 (Prototype)
+**Version**: 2.0.0 (Multi-Certification)
 
 **Status**: ✅ Ready for use
 
